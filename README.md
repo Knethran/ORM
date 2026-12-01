@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 1-12-2026 
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
@@ -32,11 +32,41 @@ Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
 
-
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle List</title>
+</head>
+<body>
+    <h1>Vehicle List</h1>
+    <table border="1">
+        <tr>
+            <th>Vehicle ID</th>
+            <th>Make</th>
+            <th>Model</th>
+            <th>Year</th>
+            <th>Color</th>
+            <th>License Plate</th>
+        </tr>
+        {% for vehicle in vehicles %}
+        <tr>
+            <td>{{ vehicle.vehicle_id }}</td>
+            <td>{{ vehicle.make }}</td>
+            <td>{{ vehicle.model }}</td>
+            <td>{{ vehicle.year }}</td>
+            <td>{{ vehicle.color }}</td>
+            <td>{{ vehicle.license_plate }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+```
 
 ## OUTPUT
 
-
+![1](Car-Models.png)
 
 ## RESULT
 Thus the program for creating vehicle service Database using ORM hss been executed successfully.
